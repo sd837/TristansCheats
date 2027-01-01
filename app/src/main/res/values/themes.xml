@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.TristansCheats"
+           parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#090E1A</item>
+        <item name="android:statusBarColor">#090E1A</item>
+        <item name="android:navigationBarColor">#090E1A</item>
+        <item name="android:colorAccent">#66F2C2</item>
+    </style>
+</resources>
